@@ -1,0 +1,78 @@
+Microsoft Windows [Version 10.0.26100.6725]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git checkout -b merge-features
+Switched to a new branch 'merge-features'
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>notepad src\App.js
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git checkout -b merge-main
+Switched to a new branch 'merge-main'
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>move features-1 main
+The system cannot find the file specified.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>cd App.js
+The system cannot find the path specified.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>cd src/App.js
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js>move features-1 main
+        1 dir(s) moved.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js>move features-2 main
+        1 dir(s) moved.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js>notepad ..\App.js
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js>cd
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js>cd ...
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src\App.js>cd ..
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam\src>cd ..
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git add .
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git commit -m "Merged"
+[merge-main 3fab67d] Merged
+ 3 files changed, 29 insertions(+)
+ create mode 100644 src/App.js/main/features-1/features-1.html
+ create mode 100644 src/App.js/main/features-2/features-2.html
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git push -u origin merge-main
+Enumerating objects: 13, done.
+Counting objects: 100% (13/13), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (10/10), 952 bytes | 317.00 KiB/s, done.
+Total 10 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), completed with 3 local objects.
+remote:
+remote: Create a pull request for 'merge-main' on GitHub by visiting:
+remote:      https://github.com/Shyam1046/2400033310-InSemExam/pull/new/merge-main
+remote:
+To https://github.com/Shyam1046/2400033310-InSemExam.git
+ * [new branch]      merge-main -> merge-main
+branch 'merge-main' set up to track 'origin/merge-main'.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git merge merge-main
+Updating 3de894b..3fab67d
+Fast-forward
+ README.md                                  |  1 +
+ src/App.js/main/features-1/features-1.html | 14 ++++++++++++++
+ src/App.js/main/features-2/features-2.html | 14 ++++++++++++++
+ 3 files changed, 29 insertions(+)
+ create mode 100644 src/App.js/main/features-1/features-1.html
+ create mode 100644 src/App.js/main/features-2/features-2.html
+
+C:\Users\shyam\OneDrive\Documents\2400033310-InSemLabExam>git push origin main
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Shyam1046/2400033310-InSemExam.git
+   3de894b..3fab67d  main -> main
